@@ -8,7 +8,6 @@ const U = (id: string) =>
   `https://images.unsplash.com/${id}?q=80&w=1200&auto=format&fit=crop`;
 
 type Service = {
-  tagline: string;
   name: string;
   description: string;
   features: string[];
@@ -17,7 +16,6 @@ type Service = {
 
 const SERVICES: Service[] = [
   {
-    tagline: "Screen Printing",
     name: "Sablon Manual",
     description:
       "Teknik cetak saring andalan kami dengan penguasaan penuh atas karakter tinta. Setiap desain melewati proses separasi warna dan pemilihan screen mesh yang tepat untuk menghasilkan cetakan tajam, solid, dan tahan lama pada kaos maupun apparel.",
@@ -30,7 +28,6 @@ const SERVICES: Service[] = [
     image: U("photo-1503342217505-b0a15ec3261c"),
   },
   {
-    tagline: "DTF & DTG",
     name: "Printing Digital",
     description:
       "Solusi cetak full-color untuk desain yang tidak mungkin dijangkau sablon manual. Cocok untuk gradasi, foto, dan artwork dengan warna kompleks, dengan fleksibilitas jumlah pesanan dari satuan hingga kecil.",
@@ -43,7 +40,6 @@ const SERVICES: Service[] = [
     image: U("photo-1556905055-8f358a7a47b2"),
   },
   {
-    tagline: "Merchandise",
     name: "Custom Apparel",
     description:
       "Produksi apparel dan merchandise custom dari nol sesuai identitas brand Anda. Kami mengurus mulai dari pemilihan bahan, cutting, sablon, hingga finishing dan pengemasan yang rapi.",
@@ -56,7 +52,6 @@ const SERVICES: Service[] = [
     image: U("photo-1523381210434-271e8be1f52b"),
   },
   {
-    tagline: "Creative",
     name: "Desain & Branding",
     description:
       "Tim kreatif kami membantu mewujudkan ide menjadi artwork siap produksi. Dari logo, desain sablon, hingga panduan brand agar tampilan visual Anda konsisten di setiap produk.",
@@ -69,7 +64,6 @@ const SERVICES: Service[] = [
     image: U("photo-1620799140408-edc6dcb6d633"),
   },
   {
-    tagline: "Bulk Order",
     name: "Konveksi Massal",
     description:
       "Kapasitas produksi skala besar untuk komunitas, event, instansi, dan brand yang membutuhkan volume tinggi. Harga kompetitif dengan kontrol kualitas ketat dan tenggat waktu yang terjaga.",
@@ -134,9 +128,6 @@ function ServiceRow({ service, index }: { service: Service; index: number }) {
           <span className="text-sm font-bold tabular-nums text-fuchsia-700">
             0{index + 1}
           </span>
-          <p className="uppercase tracking-[3px] text-fuchsia-700 text-[10px] md:text-xs font-bold">
-            {service.tagline}
-          </p>
         </div>
 
         <h3 className="font-serif font-black text-2xl md:text-3xl lg:text-4xl mb-4">

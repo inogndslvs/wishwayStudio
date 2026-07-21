@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   description:
     "Wishway Studio adalah studio sablon profesional dengan standar kualitas tinggi. Kami menyediakan jasa sablon, printing, dan branding berkualitas premium.",
   keywords: "sablon, printing, desain, branding, kaos, merchandise, Jakarta",
+  icons: {
+    icon: "/logo.svg",
+    shortcut: "/logo.svg",
+  },
 };
 
 export default function RootLayout({
